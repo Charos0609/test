@@ -1,0 +1,1 @@
+BOT_TOKEN = "7845087160:AAFlUZ01AtRPQxwS_AyB31SxkEjqh0cckJw"  # Bu yerga tokeningizni yozing
